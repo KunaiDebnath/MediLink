@@ -83,6 +83,18 @@ const stats = [
 export default function Landing({ navigate }: LandingProps) {
   return (
     <div className="bg-white">
+
+      <div className="lg:min-h-[calc(100vh-4rem-5px)] lg:flex lg:flex-col">
+        {/* ── Hero ── */}
+        <section className="relative overflow-hidden bg-gradient-to-br from-brand-50 via-white to-brand-50/30 pt-14 pb-12 lg:flex-1 lg:flex lg:items-center lg:py-6">
+          {/* Background decoration */}
+          <div className="absolute top-0 right-0 w-1/2 h-full bg-gradient-to-l from-brand-100/40 to-transparent pointer-events-none" aria-hidden="true" />
+          <div className="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-brand-100/50 blur-3xl pointer-events-none" aria-hidden="true" />
+          <div className="absolute -bottom-12 left-0 w-64 h-64 rounded-full bg-teal-100/40 blur-2xl pointer-events-none" aria-hidden="true" />
+
+          <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid lg:grid-cols-2 gap-12 items-center">
+
       {/* ── Hero ── */}
       <section className="relative overflow-hidden bg-gradient-to-br from-brand-50 via-white to-brand-50/30 pt-8 sm:pt-12 pb-8 sm:pb-10">
         {/* Background decoration */}
@@ -92,6 +104,7 @@ export default function Landing({ navigate }: LandingProps) {
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
+
             {/* Left content */}
             <div className="max-w-xl">
               <div className="inline-flex items-center gap-2 bg-brand-100 text-brand-700 text-xs font-semibold px-3 py-1.5 rounded-full mb-4">
@@ -172,7 +185,20 @@ export default function Landing({ navigate }: LandingProps) {
             </div>
           </div>
         </div>
-      </section>
+        </section>
+
+
+        {/* ── Stats ── */}
+        <section className="bg-brand-600 py-8 lg:py-9">
+          <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center text-white">
+              {stats.map(s => (
+                <div key={s.label}>
+                  <p className="text-3xl font-bold mb-1">{s.value}</p>
+                  <p className="text-brand-200 text-sm">{s.label}</p>
+                </div>
+              ))}
+            </div>
 
       {/* ── Stats ── */}
       <section className="bg-brand-600 py-6 sm:py-8">
@@ -184,9 +210,10 @@ export default function Landing({ navigate }: LandingProps) {
                 <p className="text-brand-200 text-sm">{s.label}</p>
               </div>
             ))}
+
           </div>
-        </div>
-      </section>
+        </section>
+      </div>
 
       {/* ── How it works ── */}
       <section className="py-20 bg-surface">
@@ -266,7 +293,7 @@ export default function Landing({ navigate }: LandingProps) {
               Medi<span className="text-brand-400">Link</span>
             </div>
             <div className="text-center text-sm text-slate-500">
-              <p>© 2026 MediLink(Kunai). All rights reserved.</p>
+              <p>© 2026 MediLink. All rights reserved.</p>
               <p className="mt-1 text-slate-400">
                 Developed By <span className="text-white font-medium">Kunai Debnath</span>
               </p>
