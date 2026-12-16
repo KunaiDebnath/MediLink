@@ -265,7 +265,12 @@ export default function Landing({ navigate }: LandingProps) {
               </div>
               Medi<span className="text-brand-400">Link</span>
             </div>
-            <p className="text-sm text-slate-500">© 2026 MediLink(Kunai). All rights reserved.</p>
+            <div className="text-center text-sm text-slate-500">
+              <p>© 2026 MediLink(Kunai). All rights reserved.</p>
+              <p className="mt-1 text-slate-400">
+                Developed By <span className="text-white font-medium">Kunai Debnath</span>
+              </p>
+            </div>
             <div className="flex gap-4 text-sm">
               <a href="#" className="hover:text-white transition-colors">Privacy</a>
               <a href="#" className="hover:text-white transition-colors">Terms</a>
